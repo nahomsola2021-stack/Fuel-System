@@ -2,7 +2,6 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { supabase } from "../lib/supabaseClient";
 import { chanceLabelsByLang, fuelLabelsByLang, t } from "../i18n";
 import type { Lang } from "../i18n";
-import logo from '../assets/logo.png';
 
 import "leaflet/dist/leaflet.css";
 import { MapContainer, Marker, TileLayer } from "react-leaflet";
